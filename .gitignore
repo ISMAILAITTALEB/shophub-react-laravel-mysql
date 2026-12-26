@@ -1,0 +1,17 @@
+# Dependencies
+vendor/
+node_modules/
+
+# Environment & local databases
+.env
+*.sqlite
+database.sqlite
+
+# Build output
+dist/
+frontend/dist/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
