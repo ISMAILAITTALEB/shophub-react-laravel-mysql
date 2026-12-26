@@ -66,6 +66,18 @@ function computeDashboard({ products, orders, customers }) {
   };
 }
 
+function Marquee() {
+  return (
+    <div className="marquee" aria-hidden="true">
+      <div className="marquee-track">
+        {[0, 1].map((copy) => (
+          <span key={copy}>New season <i>✳</i> <em>Electronics</em> <i>✳</i> Fashion <i>✳</i> <em>Home &amp; living</em> <i>✳</i> Sports <i>✳</i> <em>Delivered in Morocco</em> <i>✳</i>{' '}</span>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function App() {
   const [user, setUser] = useState(() => {
     try { return JSON.parse(localStorage.getItem('shophub_user')); } catch { return null; }
@@ -189,7 +201,8 @@ export default function App() {
       <main>
         <header className="topbar">
           <div>
-            <h1>{titles[view][0]}</h1>
+            <p className="eyebrow">{String(nav.findIndex(([k]) => k === view) + 1).padStart(2, '0')} — ShopHub</p>
+            <h1>{titles[view][0]}<em>.</em></h1>
             <p>{titles[view][1]}</p>
           </div>
           <div className="toolbar">
@@ -200,6 +213,7 @@ export default function App() {
             </button>
           </div>
         </header>
+        <Marquee />
 
         {loading && <div className="panel empty">Loading…</div>}
         {!loading && view === 'dashboard' && <Dashboard data={data} setView={setView} />}
@@ -275,7 +289,7 @@ function AuthView({ onSession }) {
     <div className="auth-wrap">
       <div className="auth-photo" style={{ backgroundImage: `url(${photos.login})` }}>
         <div className="auth-photo-text">
-          <h2>Everything your store needs, in one place.</h2>
+          <h2>Everything your store <em>needs</em>, in one place.</h2>
           <p>Products, orders, customers and revenue — powered by React, Laravel &amp; MySQL.</p>
         </div>
       </div>
@@ -427,8 +441,8 @@ function Shop({ data, onAdd }) {
     <>
       <section className="hero" style={{ backgroundImage: `url(${photos.hero})` }}>
         <div className="hero-text">
-          <span className="hero-kicker">ShopHub Store</span>
-          <h2>Quality products, delivered anywhere in Morocco.</h2>
+          <span className="hero-kicker">01 — ShopHub Store · New season</span>
+          <h2>Quality products, <em>delivered</em> anywhere in Morocco.</h2>
           <p>{data.products.length} products across {data.categories.length} categories — electronics, fashion, home, sports and more.</p>
           <a className="btn hero-cta" href="#shop-products">Shop now</a>
         </div>
