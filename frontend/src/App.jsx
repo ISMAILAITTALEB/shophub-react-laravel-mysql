@@ -1,11 +1,45 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { api, getToken, setToken, listFrom } from './api.js';
-import { demoData, demoUser } from './demoData.js';
+import { demoData, demoUser, photos } from './demoData.js';
 
 const fmt = (n) => `${Number(n || 0).toLocaleString('en-US', { maximumFractionDigits: 0 })} MAD`;
 const initials = (name = '') => name.split(' ').map((w) => w[0]).slice(0, 2).join('').toUpperCase();
 const STATUSES = ['pending', 'processing', 'shipped', 'delivered', 'cancelled'];
 const dateStr = (d) => (d ? new Date(d).toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }) : '—');
+const productImg = (p) => p?.image_url || photos.products[p?.slug] || '';
+const categoryImg = (c) => c?.image_url || photos.categories[c?.slug] || '';
+
+// Real photo with initials fallback — a dead URL never breaks the layout.
+function Photo({ src, alt = '', className = '' }) {
+  const [failed, setFailed] = useState(false);
+  if (!src || failed) return <div className={`photo-fallback ${className}`} aria-label={alt}>{initials(alt)}</div>;
+  return <img className={className} src={src} alt={alt} loading="lazy" onError={() => setFailed(true)} />;
+}
+
+const ICONS = {
+  dashboard: 'M4 4h7v7H4zM13 4h7v4h-7zM13 10h7v10h-7zM4 13h7v7H4z',
+  shop: 'M5 8h14l-1.2 11a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Zm3.5 0a3.5 3.5 0 0 1 7 0',
+  products: 'M12 3 4 7v10l8 4 8-4V7l-8-4Zm0 0v18M4 7l8 4 8-4',
+  categories: 'M4 4h7l9 9-7 7-9-9V4Zm3.5 3.5h.01',
+  orders: 'M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21V3Zm3 5h6M9 12h6',
+  customers: 'M16 19a4 4 0 0 0-8 0M12 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm7 8a4 4 0 0 0-3-3.9M17.5 4.2a3.5 3.5 0 0 1 0 6.6',
+  cart: 'M3 4h2.5l2.2 11.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6m3 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm9 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z',
+  revenue: 'M4 19V9m5.5 10V5M15 19v-8m5 8V7',
+  logout: 'M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3m6 14 5-5-5-5m5 5H9',
+};
+function Icon({ name, size = 18 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d={ICONS[name]} />
+    </svg>
+  );
+}
+const Stars = ({ value }) => (
+  <span className="stars" aria-label={`${Number(value).toFixed(1)} out of 5`}>
+    {[1, 2, 3, 4, 5].map((i) => <span key={i} className={i <= Math.round(value) ? 'on' : ''}>★</span>)}
+  </span>
+);
 
 function computeDashboard({ products, orders, customers }) {
   const valid = orders.filter((o) => o.status !== 'cancelled');
@@ -138,7 +172,9 @@ export default function App() {
         <p className="nav-label">Main menu</p>
         <nav>
           {nav.map(([key, label]) => (
-            <button key={key} className={view === key ? 'active' : ''} onClick={() => setView(key)}>{label}</button>
+            <button key={key} className={view === key ? 'active' : ''} onClick={() => setView(key)}>
+              <Icon name={key} />{label}
+            </button>
           ))}
         </nav>
         <div className="side-user">
@@ -146,7 +182,7 @@ export default function App() {
             <span className="avatar">{initials(user.name)}</span>
             <div><strong>{user.name}</strong><small>{user.role}</small></div>
           </div>
-          <button className="logout" onClick={logout}>Log out</button>
+          <button className="logout" onClick={logout}><Icon name="logout" size={16} /> Log out</button>
         </div>
       </aside>
 
@@ -158,8 +194,9 @@ export default function App() {
           </div>
           <div className="toolbar">
             {demo && <span className="demo-badge">Demo data</span>}
-            <button className="btn secondary" onClick={() => setCartOpen(true)}>
-              Cart ({cart.reduce((s, i) => s + i.quantity, 0)})
+            <button className="btn secondary cart-btn" onClick={() => setCartOpen(true)}>
+              <Icon name="cart" /> Cart
+              <span className="cart-count">{cart.reduce((s, i) => s + i.quantity, 0)}</span>
             </button>
           </div>
         </header>
@@ -236,6 +273,12 @@ function AuthView({ onSession }) {
 
   return (
     <div className="auth-wrap">
+      <div className="auth-photo" style={{ backgroundImage: `url(${photos.login})` }}>
+        <div className="auth-photo-text">
+          <h2>Everything your store needs, in one place.</h2>
+          <p>Products, orders, customers and revenue — powered by React, Laravel &amp; MySQL.</p>
+        </div>
+      </div>
       <div className="auth-card">
         <div className="logo"><span className="logo-mark">S</span> Shop<span>Hub</span></div>
         <h1>{mode === 'login' ? 'Welcome back' : 'Create your account'}</h1>
@@ -275,10 +318,17 @@ function Dashboard({ data, setView }) {
   return (
     <>
       <section className="stats">
-        <div className="stat"><small>Total revenue</small><strong>{fmt(d.total_revenue)}</strong><div className="sub">Excluding cancelled</div></div>
-        <div className="stat"><small>Orders</small><strong>{d.orders_count}</strong><div className="sub">All time</div></div>
-        <div className="stat"><small>Products</small><strong>{d.products_count}</strong><div className="sub">In catalog</div></div>
-        <div className="stat"><small>Customers</small><strong>{d.customers_count}</strong><div className="sub">Registered</div></div>
+        {[
+          ['revenue', 'Total revenue', fmt(d.total_revenue), 'Excluding cancelled'],
+          ['orders', 'Orders', d.orders_count, 'All time'],
+          ['products', 'Products', d.products_count, 'In catalog'],
+          ['customers', 'Customers', d.customers_count, 'Registered accounts'],
+        ].map(([icon, label, value, sub]) => (
+          <div className="stat" key={label}>
+            <span className="stat-icon"><Icon name={icon} size={20} /></span>
+            <small>{label}</small><strong>{value}</strong><div className="sub">{sub}</div>
+          </div>
+        ))}
       </section>
       <div className="grid-2">
         <section className="panel">
@@ -298,7 +348,10 @@ function Dashboard({ data, setView }) {
           {d.low_stock.length === 0 && <div className="empty">Everything is well stocked.</div>}
           <ul className="list">
             {d.low_stock.map((p) => (
-              <li key={p.id}><span>{p.name}</span><b className="low">{p.stock} left</b></li>
+              <li key={p.id}>
+                <span className="list-item"><Photo src={productImg(p)} alt={p.name} className="thumb-sm" />{p.name}</span>
+                <b className="low">{p.stock} left</b>
+              </li>
             ))}
           </ul>
         </section>
@@ -338,18 +391,28 @@ function OrdersTable({ orders, actions }) {
 
 function ProductCard({ product, children }) {
   return (
-    <div className="card">
-      <div className="thumb">{initials(product.name)}</div>
-      <span className="cat">{product.category?.name || 'Product'}</span>
-      <h3>{product.name}</h3>
-      <p>{product.description}</p>
-      <div className="price">{fmt(product.price)}</div>
-      <div className="meta">
-        <span className={product.stock <= 5 ? 'low' : ''}>{product.stock > 0 ? `${product.stock} in stock` : 'Out of stock'}</span>
-        {product.reviews_avg_rating && <span>★ {Number(product.reviews_avg_rating).toFixed(1)} ({product.reviews_count})</span>}
+    <article className="card product-card">
+      <div className="card-photo">
+        <Photo src={productImg(product)} alt={product.name} className="card-img" />
+        <span className="cat-badge">{product.category?.name || 'Product'}</span>
+        {product.stock > 0 && product.stock <= 5 && <span className="stock-badge">Only {product.stock} left</span>}
+        {product.stock <= 0 && <span className="stock-badge out">Out of stock</span>}
       </div>
-      {children}
-    </div>
+      <div className="card-body">
+        <h3>{product.name}</h3>
+        {product.reviews_avg_rating
+          ? <div className="rating"><Stars value={product.reviews_avg_rating} /><span>{Number(product.reviews_avg_rating).toFixed(1)} ({product.reviews_count})</span></div>
+          : <div className="rating muted">No reviews yet</div>}
+        <p>{product.description}</p>
+        <div className="price-row">
+          <span className="price">{fmt(product.price)}</span>
+          <span className={product.stock <= 5 ? 'stock low' : 'stock'}>
+            <span className="stock-dot" />{product.stock > 0 ? `${product.stock} in stock` : 'Out of stock'}
+          </span>
+        </div>
+        {children}
+      </div>
+    </article>
   );
 }
 
@@ -361,28 +424,57 @@ function Shop({ data, onAdd }) {
     (!category || String(p.category_id) === category) &&
     p.name.toLowerCase().includes(search.toLowerCase())), [data.products, search, category]);
   return (
-    <section className="panel">
+    <>
+      <section className="hero" style={{ backgroundImage: `url(${photos.hero})` }}>
+        <div className="hero-text">
+          <span className="hero-kicker">ShopHub Store</span>
+          <h2>Quality products, delivered anywhere in Morocco.</h2>
+          <p>{data.products.length} products across {data.categories.length} categories — electronics, fashion, home, sports and more.</p>
+          <a className="btn hero-cta" href="#shop-products">Shop now</a>
+        </div>
+      </section>
+
+      <section className="cat-cards">
+        {data.categories.map((c) => (
+          <button key={c.id} className={`cat-card ${String(c.id) === category ? 'active' : ''}`}
+            onClick={() => setCategory(String(c.id) === category ? '' : String(c.id))}>
+            <Photo src={categoryImg(c)} alt={c.name} className="cat-card-img" />
+            <span className="cat-card-label">
+              <b>{c.name}</b>
+              <small>{c.products_count ?? data.products.filter((p) => p.category_id === c.id).length} products</small>
+            </span>
+          </button>
+        ))}
+      </section>
+
+    <section className="panel" id="shop-products">
       <div className="panel-head">
         <div><h2>Products</h2><span className="panel-sub">{products.length} available</span></div>
         <div className="toolbar">
           <input type="search" placeholder="Search products…" value={search} onChange={(e) => setSearch(e.target.value)} />
-          <select value={category} onChange={(e) => setCategory(e.target.value)}>
-            <option value="">All categories</option>
-            {data.categories.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
-          </select>
         </div>
       </div>
+      <div className="chips">
+        <button className={`chip ${!category ? 'active' : ''}`} onClick={() => setCategory('')}>All</button>
+        {data.categories.map((c) => (
+          <button key={c.id} className={`chip ${String(c.id) === category ? 'active' : ''}`}
+            onClick={() => setCategory(String(c.id))}>{c.name}</button>
+        ))}
+      </div>
       {products.length === 0 && <div className="empty">No products match your search.</div>}
-      <div className="card-grid">
+      <div className="card-grid shop-grid">
         {products.map((p) => (
           <ProductCard key={p.id} product={p}>
             <div className="actions">
-              <button className="btn" disabled={p.stock <= 0} onClick={() => onAdd(p)}>Add to cart</button>
+              <button className="btn add-btn" disabled={p.stock <= 0} onClick={() => onAdd(p)}>
+                <Icon name="cart" size={16} /> Add to cart
+              </button>
             </div>
           </ProductCard>
         ))}
       </div>
     </section>
+    </>
   );
 }
 
@@ -450,7 +542,10 @@ function Products({ data, isAdmin, mutate }) {
         <tbody>
           {products.map((p) => (
             <tr key={p.id}>
-              <td><div className="cell-main">{p.name}</div><div className="cell-sub">{p.slug}</div></td>
+              <td><div className="cell-product">
+                <Photo src={productImg(p)} alt={p.name} className="thumb-sm" />
+                <div><div className="cell-main">{p.name}</div><div className="cell-sub">{p.slug}</div></div>
+              </div></td>
               <td>{p.category?.name}</td>
               <td><b>{fmt(p.price)}</b></td>
               <td className={p.stock <= 5 ? 'low' : ''}>{p.stock}</td>
@@ -495,6 +590,7 @@ function ProductForm({ product, categories, close, onSave }) {
           </select>
         </label>
         <label>Image URL (optional)<input value={form.image_url} onChange={set('image_url')} placeholder="https://…" /></label>
+        {form.image_url && <Photo src={form.image_url} alt={form.name || 'Product'} className="form-preview" />}
         <label style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
           <input type="checkbox" checked={!!form.is_active} onChange={set('is_active')} /> Active in shop
         </label>
@@ -540,17 +636,22 @@ function Categories({ data, isAdmin, mutate }) {
         {data.categories.map((c) => {
           const count = c.products_count ?? data.products.filter((p) => p.category_id === c.id).length;
           return (
-            <div className="card" key={c.id}>
-              <div className="thumb">{initials(c.name)}</div>
+            <div className="card category-card" key={c.id}>
+              <div className="card-photo">
+                <Photo src={categoryImg(c)} alt={c.name} className="card-img" />
+                <span className="cat-badge">{count} products</span>
+              </div>
+              <div className="card-body">
               <h3>{c.name}</h3>
               <p>{c.description}</p>
-              <div className="meta"><span><b>{count}</b> products</span><span>{c.slug}</span></div>
+              <div className="meta"><span>{c.slug}</span></div>
               {isAdmin && (
                 <div className="actions">
                   <button className="btn secondary" onClick={() => setEditing(c)}>Edit</button>
                   <button className="btn danger" onClick={() => remove(c)}>Delete</button>
                 </div>
               )}
+              </div>
             </div>
           );
         })}
@@ -631,7 +732,13 @@ function Orders({ data, isAdmin, mutate, user }) {
         <Modal title={`Order #${selected.id}`} sub={`${selected.user?.name || user.name} · ${dateStr(selected.created_at)}`} close={() => setSelected(null)}>
           <ul className="list">
             {(selected.items || []).map((i) => (
-              <li key={i.id}><span>{i.product?.name || `Product #${i.product_id}`} × {i.quantity}</span><b>{fmt(i.price * i.quantity)}</b></li>
+              <li key={i.id}>
+                <span className="list-item">
+                  <Photo src={productImg(i.product)} alt={i.product?.name || 'Product'} className="thumb-sm" />
+                  {i.product?.name || `Product #${i.product_id}`} × {i.quantity}
+                </span>
+                <b>{fmt(i.price * i.quantity)}</b>
+              </li>
             ))}
           </ul>
           <div className="cart-total"><span>Total</span><span>{fmt(selected.total)}</span></div>
@@ -658,7 +765,10 @@ function Customers({ data }) {
         <tbody>
           {customers.map((c) => (
             <tr key={c.id}>
-              <td><div className="cell-main">{c.name}</div><div className="cell-sub">{c.email}</div></td>
+              <td><div className="cell-product">
+                <span className="avatar">{initials(c.name)}</span>
+                <div><div className="cell-main">{c.name}</div><div className="cell-sub">{c.email}</div></div>
+              </div></td>
               <td>{c.phone || '—'}</td>
               <td>{c.address || '—'}</td>
               <td>{c.orders_count ?? 0}</td>
@@ -685,7 +795,8 @@ function CartDrawer({ cart, setCart, close, onCheckout, user }) {
         {cart.length === 0 && <div className="empty">Your cart is empty. Add products from the Shop.</div>}
         {cart.map((i) => (
           <div className="cart-item" key={i.product.id}>
-            <div>
+            <Photo src={productImg(i.product)} alt={i.product.name} className="thumb-md" />
+            <div className="cart-item-info">
               <div className="cell-main">{i.product.name}</div>
               <div className="cell-sub">{fmt(i.product.price)} each</div>
               <div className="qty" style={{ marginTop: 8 }}>

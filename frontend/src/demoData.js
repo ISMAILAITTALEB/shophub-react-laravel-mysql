@@ -8,7 +8,8 @@ export const demoData = {
    "description": "Phones, laptops, audio and accessories",
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
-   "products_count": 5
+   "products_count": 5,
+   "image_url": "https://images.pexels.com/photos/3981749/pexels-photo-3981749.jpeg?auto=compress&cs=tinysrgb&w=800"
   },
   {
    "id": 2,
@@ -17,7 +18,8 @@ export const demoData = {
    "description": "Appliances and essentials for your home",
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
-   "products_count": 4
+   "products_count": 4,
+   "image_url": "https://images.pexels.com/photos/6920443/pexels-photo-6920443.jpeg?auto=compress&cs=tinysrgb&w=800"
   },
   {
    "id": 3,
@@ -26,7 +28,8 @@ export const demoData = {
    "description": "Clothing, shoes and accessories",
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
-   "products_count": 4
+   "products_count": 4,
+   "image_url": "https://images.pexels.com/photos/11435536/pexels-photo-11435536.jpeg?auto=compress&cs=tinysrgb&w=800"
   },
   {
    "id": 4,
@@ -35,7 +38,8 @@ export const demoData = {
    "description": "Gear for training and outdoor activities",
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
-   "products_count": 4
+   "products_count": 4,
+   "image_url": "https://images.pexels.com/photos/6455772/pexels-photo-6455772.jpeg?auto=compress&cs=tinysrgb&w=800"
   },
   {
    "id": 5,
@@ -44,7 +48,8 @@ export const demoData = {
    "description": "Skincare, grooming and wellness",
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
-   "products_count": 3
+   "products_count": 3,
+   "image_url": "https://images.pexels.com/photos/6724353/pexels-photo-6724353.jpeg?auto=compress&cs=tinysrgb&w=800"
   },
   {
    "id": 6,
@@ -53,7 +58,8 @@ export const demoData = {
    "description": "Books, games and entertainment",
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
-   "products_count": 4
+   "products_count": 4,
+   "image_url": "https://images.pexels.com/photos/3747468/pexels-photo-3747468.jpeg?auto=compress&cs=tinysrgb&w=800"
   }
  ],
  "products": [
@@ -65,7 +71,7 @@ export const demoData = {
    "description": "Wireless Noise-Cancelling Headphones \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "899.00",
    "stock": 42,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/7772548/pexels-photo-7772548.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
@@ -88,7 +94,7 @@ export const demoData = {
    "description": "Smartphone X14 Pro 256GB \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "6499.00",
    "stock": 18,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/6751554/pexels-photo-6751554.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
@@ -111,7 +117,7 @@ export const demoData = {
    "description": "UltraBook Laptop 14\" 16GB RAM \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "9499.00",
    "stock": 9,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/27200831/pexels-photo-27200831/free-photo-of-bureau-werkplaats-laptop-computer.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
@@ -134,7 +140,7 @@ export const demoData = {
    "description": "Bluetooth Portable Speaker \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "449.00",
    "stock": 65,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/31683433/pexels-photo-31683433.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
@@ -157,7 +163,7 @@ export const demoData = {
    "description": "Smart Watch Series 7 \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "1799.00",
    "stock": 27,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/5081420/pexels-photo-5081420.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
@@ -180,7 +186,7 @@ export const demoData = {
    "description": "Espresso Coffee Machine \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "1299.00",
    "stock": 14,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/4349957/pexels-photo-4349957.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
@@ -203,7 +209,7 @@ export const demoData = {
    "description": "Air Fryer XL 5.5L \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "799.00",
    "stock": 33,
-   "image_url": null,
+   "image_url": "https://cleanplates.com/wp-content/uploads/Overcrow-Air-Fryer-Tips-Unsplash.jpg",
    "is_active": true,
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
@@ -226,7 +232,7 @@ export const demoData = {
    "description": "Non-Stick Cookware Set 10 pcs \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "649.00",
    "stock": 21,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/4509047/pexels-photo-4509047.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
@@ -249,7 +255,7 @@ export const demoData = {
    "description": "Robot Vacuum Cleaner \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "2199.00",
    "stock": 7,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/8566427/pexels-photo-8566427.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
@@ -272,7 +278,7 @@ export const demoData = {
    "description": "Men's Leather Sneakers \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "599.00",
    "stock": 48,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/18202580/pexels-photo-18202580/free-photo-of-foot-of-a-person-wearing-a-white-shoe.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
@@ -295,7 +301,7 @@ export const demoData = {
    "description": "Women's Denim Jacket \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "449.00",
    "stock": 36,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/36647222/pexels-photo-36647222/free-photo-of-retrat-casual-d-un-jove-amb-jaqueta-texana.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:36.000000Z",
    "updated_at": "2026-12-26T15:53:36.000000Z",
@@ -318,7 +324,7 @@ export const demoData = {
    "description": "Classic Sunglasses UV400 \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "249.00",
    "stock": 80,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/32942848/pexels-photo-32942848/free-photo-of-elegante-sorte-solbriller-pa-minimalistisk-baggrund.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:37.000000Z",
    "updated_at": "2026-12-26T15:53:37.000000Z",
@@ -341,7 +347,7 @@ export const demoData = {
    "description": "Canvas Backpack 20L \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "349.00",
    "stock": 54,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/18886236/pexels-photo-18886236.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:37.000000Z",
    "updated_at": "2026-12-26T15:53:37.000000Z",
@@ -364,7 +370,7 @@ export const demoData = {
    "description": "Adjustable Dumbbell Set 24kg \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "1099.00",
    "stock": 12,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/8933589/pexels-photo-8933589.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:37.000000Z",
    "updated_at": "2026-12-26T15:53:37.000000Z",
@@ -387,7 +393,7 @@ export const demoData = {
    "description": "Yoga Mat Pro 6mm \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "199.00",
    "stock": 90,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/8437015/pexels-photo-8437015.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:37.000000Z",
    "updated_at": "2026-12-26T15:53:37.000000Z",
@@ -410,7 +416,7 @@ export const demoData = {
    "description": "Mountain Bike 27.5\" \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "3299.00",
    "stock": 5,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/7614428/pexels-photo-7614428.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:37.000000Z",
    "updated_at": "2026-12-26T15:53:37.000000Z",
@@ -433,7 +439,7 @@ export const demoData = {
    "description": "Fitness Resistance Bands Set \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "149.00",
    "stock": 120,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/12859461/pexels-photo-12859461.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:37.000000Z",
    "updated_at": "2026-12-26T15:53:37.000000Z",
@@ -456,7 +462,7 @@ export const demoData = {
    "description": "Argan Oil Hair Care Set \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "279.00",
    "stock": 64,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/30408324/pexels-photo-30408324.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:37.000000Z",
    "updated_at": "2026-12-26T15:53:37.000000Z",
@@ -479,7 +485,7 @@ export const demoData = {
    "description": "Electric Toothbrush Sonic \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "399.00",
    "stock": 38,
-   "image_url": null,
+   "image_url": "https://vsreports.com/wp-content/uploads/2025/04/goby-kW1dP_AALDI-unsplash.jpg",
    "is_active": true,
    "created_at": "2026-12-26T15:53:37.000000Z",
    "updated_at": "2026-12-26T15:53:37.000000Z",
@@ -502,7 +508,7 @@ export const demoData = {
    "description": "Vitamin C Face Serum 30ml \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "229.00",
    "stock": 3,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/11159157/pexels-photo-11159157.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:37.000000Z",
    "updated_at": "2026-12-26T15:53:37.000000Z",
@@ -525,7 +531,7 @@ export const demoData = {
    "description": "\"Clean Code\" \u2014 Robert C. Martin \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "329.00",
    "stock": 25,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/23833967/pexels-photo-23833967.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:37.000000Z",
    "updated_at": "2026-12-26T15:53:37.000000Z",
@@ -548,7 +554,7 @@ export const demoData = {
    "description": "\"Atomic Habits\" \u2014 James Clear \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "199.00",
    "stock": 41,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/6633702/pexels-photo-6633702.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:37.000000Z",
    "updated_at": "2026-12-26T15:53:37.000000Z",
@@ -571,7 +577,7 @@ export const demoData = {
    "description": "Wireless Game Controller \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "549.00",
    "stock": 29,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/29650302/pexels-photo-29650302.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:37.000000Z",
    "updated_at": "2026-12-26T15:53:37.000000Z",
@@ -594,7 +600,7 @@ export const demoData = {
    "description": "Board Game: Strategy Edition \u2014 quality product from ShopHub, delivered anywhere in Morocco.",
    "price": "299.00",
    "stock": 16,
-   "image_url": null,
+   "image_url": "https://images.pexels.com/photos/4114595/pexels-photo-4114595.jpeg?auto=compress&cs=tinysrgb&w=800",
    "is_active": true,
    "created_at": "2026-12-26T15:53:37.000000Z",
    "updated_at": "2026-12-26T15:53:37.000000Z",
@@ -637,7 +643,7 @@ export const demoData = {
       "id": 23,
       "name": "Wireless Game Controller",
       "slug": "wireless-game-controller",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/29650302/pexels-photo-29650302.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -652,7 +658,7 @@ export const demoData = {
       "id": 9,
       "name": "Robot Vacuum Cleaner",
       "slug": "robot-vacuum-cleaner",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/8566427/pexels-photo-8566427.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -683,7 +689,7 @@ export const demoData = {
       "id": 13,
       "name": "Canvas Backpack 20L",
       "slug": "canvas-backpack-20l",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/18886236/pexels-photo-18886236.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -698,7 +704,7 @@ export const demoData = {
       "id": 7,
       "name": "Air Fryer XL 5.5L",
       "slug": "air-fryer-xl-55l",
-      "image_url": null
+      "image_url": "https://cleanplates.com/wp-content/uploads/Overcrow-Air-Fryer-Tips-Unsplash.jpg"
      }
     }
    ]
@@ -729,7 +735,7 @@ export const demoData = {
       "id": 9,
       "name": "Robot Vacuum Cleaner",
       "slug": "robot-vacuum-cleaner",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/8566427/pexels-photo-8566427.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -744,7 +750,7 @@ export const demoData = {
       "id": 13,
       "name": "Canvas Backpack 20L",
       "slug": "canvas-backpack-20l",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/18886236/pexels-photo-18886236.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -775,7 +781,7 @@ export const demoData = {
       "id": 3,
       "name": "UltraBook Laptop 14\" 16GB RAM",
       "slug": "ultrabook-laptop-14-16gb-ram",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/27200831/pexels-photo-27200831/free-photo-of-bureau-werkplaats-laptop-computer.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -806,7 +812,7 @@ export const demoData = {
       "id": 4,
       "name": "Bluetooth Portable Speaker",
       "slug": "bluetooth-portable-speaker",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/31683433/pexels-photo-31683433.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -821,7 +827,7 @@ export const demoData = {
       "id": 20,
       "name": "Vitamin C Face Serum 30ml",
       "slug": "vitamin-c-face-serum-30ml",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/11159157/pexels-photo-11159157.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -836,7 +842,7 @@ export const demoData = {
       "id": 18,
       "name": "Argan Oil Hair Care Set",
       "slug": "argan-oil-hair-care-set",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/30408324/pexels-photo-30408324.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -867,7 +873,7 @@ export const demoData = {
       "id": 6,
       "name": "Espresso Coffee Machine",
       "slug": "espresso-coffee-machine",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/4349957/pexels-photo-4349957.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -882,7 +888,7 @@ export const demoData = {
       "id": 20,
       "name": "Vitamin C Face Serum 30ml",
       "slug": "vitamin-c-face-serum-30ml",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/11159157/pexels-photo-11159157.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -913,7 +919,7 @@ export const demoData = {
       "id": 12,
       "name": "Classic Sunglasses UV400",
       "slug": "classic-sunglasses-uv400",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/32942848/pexels-photo-32942848/free-photo-of-elegante-sorte-solbriller-pa-minimalistisk-baggrund.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -928,7 +934,7 @@ export const demoData = {
       "id": 22,
       "name": "\"Atomic Habits\" \u2014 James Clear",
       "slug": "atomic-habits-james-clear",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/6633702/pexels-photo-6633702.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -959,7 +965,7 @@ export const demoData = {
       "id": 3,
       "name": "UltraBook Laptop 14\" 16GB RAM",
       "slug": "ultrabook-laptop-14-16gb-ram",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/27200831/pexels-photo-27200831/free-photo-of-bureau-werkplaats-laptop-computer.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -974,7 +980,7 @@ export const demoData = {
       "id": 16,
       "name": "Mountain Bike 27.5\"",
       "slug": "mountain-bike-275",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/7614428/pexels-photo-7614428.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1005,7 +1011,7 @@ export const demoData = {
       "id": 24,
       "name": "Board Game: Strategy Edition",
       "slug": "board-game-strategy-edition",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/4114595/pexels-photo-4114595.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1020,7 +1026,7 @@ export const demoData = {
       "id": 15,
       "name": "Yoga Mat Pro 6mm",
       "slug": "yoga-mat-pro-6mm",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/8437015/pexels-photo-8437015.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1035,7 +1041,7 @@ export const demoData = {
       "id": 3,
       "name": "UltraBook Laptop 14\" 16GB RAM",
       "slug": "ultrabook-laptop-14-16gb-ram",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/27200831/pexels-photo-27200831/free-photo-of-bureau-werkplaats-laptop-computer.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1066,7 +1072,7 @@ export const demoData = {
       "id": 4,
       "name": "Bluetooth Portable Speaker",
       "slug": "bluetooth-portable-speaker",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/31683433/pexels-photo-31683433.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1081,7 +1087,7 @@ export const demoData = {
       "id": 9,
       "name": "Robot Vacuum Cleaner",
       "slug": "robot-vacuum-cleaner",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/8566427/pexels-photo-8566427.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1112,7 +1118,7 @@ export const demoData = {
       "id": 19,
       "name": "Electric Toothbrush Sonic",
       "slug": "electric-toothbrush-sonic",
-      "image_url": null
+      "image_url": "https://vsreports.com/wp-content/uploads/2025/04/goby-kW1dP_AALDI-unsplash.jpg"
      }
     },
     {
@@ -1127,7 +1133,7 @@ export const demoData = {
       "id": 7,
       "name": "Air Fryer XL 5.5L",
       "slug": "air-fryer-xl-55l",
-      "image_url": null
+      "image_url": "https://cleanplates.com/wp-content/uploads/Overcrow-Air-Fryer-Tips-Unsplash.jpg"
      }
     }
    ]
@@ -1158,7 +1164,7 @@ export const demoData = {
       "id": 22,
       "name": "\"Atomic Habits\" \u2014 James Clear",
       "slug": "atomic-habits-james-clear",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/6633702/pexels-photo-6633702.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1173,7 +1179,7 @@ export const demoData = {
       "id": 7,
       "name": "Air Fryer XL 5.5L",
       "slug": "air-fryer-xl-55l",
-      "image_url": null
+      "image_url": "https://cleanplates.com/wp-content/uploads/Overcrow-Air-Fryer-Tips-Unsplash.jpg"
      }
     }
    ]
@@ -1204,7 +1210,7 @@ export const demoData = {
       "id": 7,
       "name": "Air Fryer XL 5.5L",
       "slug": "air-fryer-xl-55l",
-      "image_url": null
+      "image_url": "https://cleanplates.com/wp-content/uploads/Overcrow-Air-Fryer-Tips-Unsplash.jpg"
      }
     },
     {
@@ -1219,7 +1225,7 @@ export const demoData = {
       "id": 13,
       "name": "Canvas Backpack 20L",
       "slug": "canvas-backpack-20l",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/18886236/pexels-photo-18886236.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1234,7 +1240,7 @@ export const demoData = {
       "id": 3,
       "name": "UltraBook Laptop 14\" 16GB RAM",
       "slug": "ultrabook-laptop-14-16gb-ram",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/27200831/pexels-photo-27200831/free-photo-of-bureau-werkplaats-laptop-computer.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1265,7 +1271,7 @@ export const demoData = {
       "id": 20,
       "name": "Vitamin C Face Serum 30ml",
       "slug": "vitamin-c-face-serum-30ml",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/11159157/pexels-photo-11159157.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1296,7 +1302,7 @@ export const demoData = {
       "id": 9,
       "name": "Robot Vacuum Cleaner",
       "slug": "robot-vacuum-cleaner",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/8566427/pexels-photo-8566427.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1327,7 +1333,7 @@ export const demoData = {
       "id": 24,
       "name": "Board Game: Strategy Edition",
       "slug": "board-game-strategy-edition",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/4114595/pexels-photo-4114595.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1342,7 +1348,7 @@ export const demoData = {
       "id": 9,
       "name": "Robot Vacuum Cleaner",
       "slug": "robot-vacuum-cleaner",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/8566427/pexels-photo-8566427.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1373,7 +1379,7 @@ export const demoData = {
       "id": 21,
       "name": "\"Clean Code\" \u2014 Robert C. Martin",
       "slug": "clean-code-robert-c-martin",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/23833967/pexels-photo-23833967.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1388,7 +1394,7 @@ export const demoData = {
       "id": 24,
       "name": "Board Game: Strategy Edition",
       "slug": "board-game-strategy-edition",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/4114595/pexels-photo-4114595.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1419,7 +1425,7 @@ export const demoData = {
       "id": 5,
       "name": "Smart Watch Series 7",
       "slug": "smart-watch-series-7",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/5081420/pexels-photo-5081420.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1434,7 +1440,7 @@ export const demoData = {
       "id": 19,
       "name": "Electric Toothbrush Sonic",
       "slug": "electric-toothbrush-sonic",
-      "image_url": null
+      "image_url": "https://vsreports.com/wp-content/uploads/2025/04/goby-kW1dP_AALDI-unsplash.jpg"
      }
     }
    ]
@@ -1465,7 +1471,7 @@ export const demoData = {
       "id": 7,
       "name": "Air Fryer XL 5.5L",
       "slug": "air-fryer-xl-55l",
-      "image_url": null
+      "image_url": "https://cleanplates.com/wp-content/uploads/Overcrow-Air-Fryer-Tips-Unsplash.jpg"
      }
     },
     {
@@ -1480,7 +1486,7 @@ export const demoData = {
       "id": 9,
       "name": "Robot Vacuum Cleaner",
       "slug": "robot-vacuum-cleaner",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/8566427/pexels-photo-8566427.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1511,7 +1517,7 @@ export const demoData = {
       "id": 23,
       "name": "Wireless Game Controller",
       "slug": "wireless-game-controller",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/29650302/pexels-photo-29650302.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1526,7 +1532,7 @@ export const demoData = {
       "id": 10,
       "name": "Men's Leather Sneakers",
       "slug": "mens-leather-sneakers",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/18202580/pexels-photo-18202580/free-photo-of-foot-of-a-person-wearing-a-white-shoe.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1541,7 +1547,7 @@ export const demoData = {
       "id": 2,
       "name": "Smartphone X14 Pro 256GB",
       "slug": "smartphone-x14-pro-256gb",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/6751554/pexels-photo-6751554.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1572,7 +1578,7 @@ export const demoData = {
       "id": 11,
       "name": "Women's Denim Jacket",
       "slug": "womens-denim-jacket",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/36647222/pexels-photo-36647222/free-photo-of-retrat-casual-d-un-jove-amb-jaqueta-texana.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1603,7 +1609,7 @@ export const demoData = {
       "id": 16,
       "name": "Mountain Bike 27.5\"",
       "slug": "mountain-bike-275",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/7614428/pexels-photo-7614428.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1618,7 +1624,7 @@ export const demoData = {
       "id": 24,
       "name": "Board Game: Strategy Edition",
       "slug": "board-game-strategy-edition",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/4114595/pexels-photo-4114595.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1649,7 +1655,7 @@ export const demoData = {
       "id": 12,
       "name": "Classic Sunglasses UV400",
       "slug": "classic-sunglasses-uv400",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/32942848/pexels-photo-32942848/free-photo-of-elegante-sorte-solbriller-pa-minimalistisk-baggrund.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1664,7 +1670,7 @@ export const demoData = {
       "id": 15,
       "name": "Yoga Mat Pro 6mm",
       "slug": "yoga-mat-pro-6mm",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/8437015/pexels-photo-8437015.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1695,7 +1701,7 @@ export const demoData = {
       "id": 19,
       "name": "Electric Toothbrush Sonic",
       "slug": "electric-toothbrush-sonic",
-      "image_url": null
+      "image_url": "https://vsreports.com/wp-content/uploads/2025/04/goby-kW1dP_AALDI-unsplash.jpg"
      }
     },
     {
@@ -1710,7 +1716,7 @@ export const demoData = {
       "id": 16,
       "name": "Mountain Bike 27.5\"",
       "slug": "mountain-bike-275",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/7614428/pexels-photo-7614428.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1725,7 +1731,7 @@ export const demoData = {
       "id": 3,
       "name": "UltraBook Laptop 14\" 16GB RAM",
       "slug": "ultrabook-laptop-14-16gb-ram",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/27200831/pexels-photo-27200831/free-photo-of-bureau-werkplaats-laptop-computer.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1756,7 +1762,7 @@ export const demoData = {
       "id": 23,
       "name": "Wireless Game Controller",
       "slug": "wireless-game-controller",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/29650302/pexels-photo-29650302.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1787,7 +1793,7 @@ export const demoData = {
       "id": 22,
       "name": "\"Atomic Habits\" \u2014 James Clear",
       "slug": "atomic-habits-james-clear",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/6633702/pexels-photo-6633702.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1802,7 +1808,7 @@ export const demoData = {
       "id": 4,
       "name": "Bluetooth Portable Speaker",
       "slug": "bluetooth-portable-speaker",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/31683433/pexels-photo-31683433.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1817,7 +1823,7 @@ export const demoData = {
       "id": 12,
       "name": "Classic Sunglasses UV400",
       "slug": "classic-sunglasses-uv400",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/32942848/pexels-photo-32942848/free-photo-of-elegante-sorte-solbriller-pa-minimalistisk-baggrund.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1848,7 +1854,7 @@ export const demoData = {
       "id": 11,
       "name": "Women's Denim Jacket",
       "slug": "womens-denim-jacket",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/36647222/pexels-photo-36647222/free-photo-of-retrat-casual-d-un-jove-amb-jaqueta-texana.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1863,7 +1869,7 @@ export const demoData = {
       "id": 4,
       "name": "Bluetooth Portable Speaker",
       "slug": "bluetooth-portable-speaker",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/31683433/pexels-photo-31683433.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1894,7 +1900,7 @@ export const demoData = {
       "id": 7,
       "name": "Air Fryer XL 5.5L",
       "slug": "air-fryer-xl-55l",
-      "image_url": null
+      "image_url": "https://cleanplates.com/wp-content/uploads/Overcrow-Air-Fryer-Tips-Unsplash.jpg"
      }
     }
    ]
@@ -1925,7 +1931,7 @@ export const demoData = {
       "id": 13,
       "name": "Canvas Backpack 20L",
       "slug": "canvas-backpack-20l",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/18886236/pexels-photo-18886236.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -1940,7 +1946,7 @@ export const demoData = {
       "id": 20,
       "name": "Vitamin C Face Serum 30ml",
       "slug": "vitamin-c-face-serum-30ml",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/11159157/pexels-photo-11159157.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -1971,7 +1977,7 @@ export const demoData = {
       "id": 7,
       "name": "Air Fryer XL 5.5L",
       "slug": "air-fryer-xl-55l",
-      "image_url": null
+      "image_url": "https://cleanplates.com/wp-content/uploads/Overcrow-Air-Fryer-Tips-Unsplash.jpg"
      }
     },
     {
@@ -1986,7 +1992,7 @@ export const demoData = {
       "id": 1,
       "name": "Wireless Noise-Cancelling Headphones",
       "slug": "wireless-noise-cancelling-headphones",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/7772548/pexels-photo-7772548.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     },
     {
@@ -2001,7 +2007,7 @@ export const demoData = {
       "id": 23,
       "name": "Wireless Game Controller",
       "slug": "wireless-game-controller",
-      "image_url": null
+      "image_url": "https://images.pexels.com/photos/29650302/pexels-photo-29650302.jpeg?auto=compress&cs=tinysrgb&w=800"
      }
     }
    ]
@@ -2153,4 +2159,45 @@ export const demoData = {
   }
  ]
 };
+
+// Real photos (Pexels) — hero, login side, category and product fallbacks by slug.
+export const photos = {
+ "hero": "https://images.pexels.com/photos/4440846/pexels-photo-4440846.jpeg?auto=compress&cs=tinysrgb&w=1600",
+ "login": "https://images.pexels.com/photos/3865901/pexels-photo-3865901.jpeg?auto=compress&cs=tinysrgb&w=1200",
+ "categories": {
+  "electronics": "https://images.pexels.com/photos/3981749/pexels-photo-3981749.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "home-kitchen": "https://images.pexels.com/photos/6920443/pexels-photo-6920443.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "fashion": "https://images.pexels.com/photos/11435536/pexels-photo-11435536.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "sports-fitness": "https://images.pexels.com/photos/6455772/pexels-photo-6455772.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "beauty-health": "https://images.pexels.com/photos/6724353/pexels-photo-6724353.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "books-media": "https://images.pexels.com/photos/3747468/pexels-photo-3747468.jpeg?auto=compress&cs=tinysrgb&w=800"
+ },
+ "products": {
+  "wireless-noise-cancelling-headphones": "https://images.pexels.com/photos/7772548/pexels-photo-7772548.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "smartphone-x14-pro-256gb": "https://images.pexels.com/photos/6751554/pexels-photo-6751554.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ultrabook-laptop-14-16gb-ram": "https://images.pexels.com/photos/27200831/pexels-photo-27200831/free-photo-of-bureau-werkplaats-laptop-computer.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "bluetooth-portable-speaker": "https://images.pexels.com/photos/31683433/pexels-photo-31683433.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "smart-watch-series-7": "https://images.pexels.com/photos/5081420/pexels-photo-5081420.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "espresso-coffee-machine": "https://images.pexels.com/photos/4349957/pexels-photo-4349957.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "air-fryer-xl-55l": "https://cleanplates.com/wp-content/uploads/Overcrow-Air-Fryer-Tips-Unsplash.jpg",
+  "non-stick-cookware-set-10-pcs": "https://images.pexels.com/photos/4509047/pexels-photo-4509047.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "robot-vacuum-cleaner": "https://images.pexels.com/photos/8566427/pexels-photo-8566427.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "mens-leather-sneakers": "https://images.pexels.com/photos/18202580/pexels-photo-18202580/free-photo-of-foot-of-a-person-wearing-a-white-shoe.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "womens-denim-jacket": "https://images.pexels.com/photos/36647222/pexels-photo-36647222/free-photo-of-retrat-casual-d-un-jove-amb-jaqueta-texana.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "classic-sunglasses-uv400": "https://images.pexels.com/photos/32942848/pexels-photo-32942848/free-photo-of-elegante-sorte-solbriller-pa-minimalistisk-baggrund.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "canvas-backpack-20l": "https://images.pexels.com/photos/18886236/pexels-photo-18886236.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "adjustable-dumbbell-set-24kg": "https://images.pexels.com/photos/8933589/pexels-photo-8933589.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "yoga-mat-pro-6mm": "https://images.pexels.com/photos/8437015/pexels-photo-8437015.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "mountain-bike-275": "https://images.pexels.com/photos/7614428/pexels-photo-7614428.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "fitness-resistance-bands-set": "https://images.pexels.com/photos/12859461/pexels-photo-12859461.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "argan-oil-hair-care-set": "https://images.pexels.com/photos/30408324/pexels-photo-30408324.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "electric-toothbrush-sonic": "https://vsreports.com/wp-content/uploads/2025/04/goby-kW1dP_AALDI-unsplash.jpg",
+  "vitamin-c-face-serum-30ml": "https://images.pexels.com/photos/11159157/pexels-photo-11159157.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "clean-code-robert-c-martin": "https://images.pexels.com/photos/23833967/pexels-photo-23833967.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "atomic-habits-james-clear": "https://images.pexels.com/photos/6633702/pexels-photo-6633702.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "wireless-game-controller": "https://images.pexels.com/photos/29650302/pexels-photo-29650302.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "board-game-strategy-edition": "https://images.pexels.com/photos/4114595/pexels-photo-4114595.jpeg?auto=compress&cs=tinysrgb&w=800"
+ }
+};
+
 export const demoUser = { id: 1, name: 'Ismail Ait taleb', email: 'admin@shophub.ma', role: 'admin' };
